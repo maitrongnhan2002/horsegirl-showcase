@@ -1,0 +1,1 @@
+var e=e=>`/horsegirl-showcase/`+e.replace(/^\/+/,``),t=`https://maitrongnhan2002.github.io/horsegirl-models`.replace(/\/+$/,``),n=e=>`${t}/${e}.glb`,r=`${t}/index.json`;export{e as n,n as r,r as t};

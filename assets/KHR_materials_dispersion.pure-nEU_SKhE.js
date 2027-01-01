@@ -1,0 +1,1 @@
+export{t as KHR_materials_dispersion}from"./KHR_materials_dispersion.pure-aXcFydX-.js";

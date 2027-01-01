@@ -1,0 +1,1 @@
+export{t as KHR_materials_coat}from"./KHR_materials_coat.pure-BrNX9AEu.js";

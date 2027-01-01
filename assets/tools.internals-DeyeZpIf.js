@@ -1,0 +1,4 @@
+import{n as e}from"./rolldown-runtime-DoHqwKmD.js";import{a as t,o as n}from"./domManagement-BnB5VPDW.js";import{a as r,r as i}from"./tools.pure-r7xtFEgs.js";async function a(e,n){return await new Promise((r,a)=>{let s,c;if(t())s=window,c=`window`;else if(typeof self<`u`)s=self,c=`self`;else{a(Error(`Cannot load script module outside of a window or a worker`));return}s._LoadScriptModuleResolve||(s._LoadScriptModuleResolve={}),s._LoadScriptModuleResolve[o]=r,e+=`
+            ${c}._LoadScriptModuleResolve[${o}](returnedValue);
+            ${c}._LoadScriptModuleResolve[${o}] = undefined;
+        `,o++,i.LoadScript(e,void 0,(e,t)=>{a(t||Error(e))},n,!0)})}var o,s=e((()=>{n(),r(),o=0}));export{s as n,a as t};

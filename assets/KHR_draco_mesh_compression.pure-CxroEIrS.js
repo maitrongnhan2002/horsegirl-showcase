@@ -1,0 +1,1 @@
+export{t as KHR_draco_mesh_compression}from"./KHR_draco_mesh_compression.pure-BGS032Tc.js";

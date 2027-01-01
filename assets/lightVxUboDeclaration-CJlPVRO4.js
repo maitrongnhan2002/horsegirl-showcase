@@ -1,0 +1,1 @@
+import{n as e,t}from"./lightVxUboDeclaration-BgHvLbZl.js";t();export{e as lightVxUboDeclarationWGSL};

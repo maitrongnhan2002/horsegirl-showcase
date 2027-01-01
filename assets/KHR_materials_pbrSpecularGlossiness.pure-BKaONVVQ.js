@@ -1,0 +1,1 @@
+export{t as KHR_materials_pbrSpecularGlossiness}from"./KHR_materials_pbrSpecularGlossiness.pure-BfytZO2T.js";

@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,r as n}from"./audioSceneComponent.pure-BUJlLG8r.js";import{n as r,r as i}from"./sound.pure-ByKkmu38.js";e((()=>{}));var a=e((()=>{n(),i(),t(r)}));export{a as t};

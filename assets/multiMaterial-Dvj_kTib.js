@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DoHqwKmD.js";import{d as t,u as n}from"./mesh.pure-CkDR0sof.js";e((()=>{}));var r=e((()=>{t(),n()}));export{r as t};

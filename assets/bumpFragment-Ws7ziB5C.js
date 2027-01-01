@@ -1,0 +1,1 @@
+import{n as e,t}from"./bumpFragment-DQdVhIas.js";e();export{t as bumpFragmentWGSL};

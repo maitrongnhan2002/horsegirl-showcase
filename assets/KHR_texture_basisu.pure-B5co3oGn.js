@@ -1,0 +1,1 @@
+export{t as KHR_texture_basisu}from"./KHR_texture_basisu.pure-Bix5mUBF.js";

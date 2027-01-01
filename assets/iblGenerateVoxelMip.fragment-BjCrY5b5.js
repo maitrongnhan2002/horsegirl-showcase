@@ -1,0 +1,1 @@
+import{n as e,t}from"./iblGenerateVoxelMip.fragment-3ptvfiXf.js";e();export{t as iblGenerateVoxelMipPixelShaderWGSL};

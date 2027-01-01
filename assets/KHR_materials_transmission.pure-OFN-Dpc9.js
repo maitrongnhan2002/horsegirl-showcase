@@ -1,0 +1,1 @@
+export{t as KHR_materials_transmission}from"./KHR_materials_transmission.pure-BejKbGsN.js";

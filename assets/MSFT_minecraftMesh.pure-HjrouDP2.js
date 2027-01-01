@@ -1,0 +1,1 @@
+export{t as MSFT_minecraftMesh}from"./MSFT_minecraftMesh.pure-Wv27DxR7.js";

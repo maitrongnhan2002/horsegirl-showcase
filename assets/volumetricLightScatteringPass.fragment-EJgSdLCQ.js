@@ -1,0 +1,1 @@
+import{n as e,t}from"./volumetricLightScatteringPass.fragment-BXmL_vMK.js";t();export{e as volumetricLightScatteringPassPixelShaderWGSL};

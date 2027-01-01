@@ -1,0 +1,1 @@
+import{n as e,t}from"./volumetricLightScatteringPass.fragment-UpOgoH_D.js";t();export{e as volumetricLightScatteringPassPixelShader};

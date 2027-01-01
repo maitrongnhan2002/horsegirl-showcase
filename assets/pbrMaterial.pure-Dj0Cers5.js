@@ -1,0 +1,1 @@
+import{i as e,n as t,r as n,t as r}from"./pbrMaterial.pure-BN46lTbd.js";e();export{r as PBRMaterial,t as RegisterPBRMaterial,n as RegisterPbrMaterial};

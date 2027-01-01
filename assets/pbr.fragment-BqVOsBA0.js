@@ -1,0 +1,1 @@
+import{n as e,t}from"./pbr.fragment-T8PRl94f.js";t();export{e as pbrPixelShaderWGSL};

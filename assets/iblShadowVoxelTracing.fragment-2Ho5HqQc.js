@@ -1,0 +1,1 @@
+import{n as e,t}from"./iblShadowVoxelTracing.fragment-Cw4mXMR4.js";e();export{t as iblShadowVoxelTracingPixelShaderWGSL};

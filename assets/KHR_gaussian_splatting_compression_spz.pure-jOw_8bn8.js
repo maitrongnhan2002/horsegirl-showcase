@@ -1,0 +1,1 @@
+export{t as KHR_gaussian_splatting_compression_spz}from"./KHR_gaussian_splatting_compression_spz.pure-rWVuI1Oc.js";

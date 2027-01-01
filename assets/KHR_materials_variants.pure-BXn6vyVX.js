@@ -1,0 +1,1 @@
+export{t as KHR_materials_variants}from"./KHR_materials_variants.pure-3k2AABfD.js";

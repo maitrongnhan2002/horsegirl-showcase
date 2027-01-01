@@ -1,0 +1,1 @@
+export{i as ClusteredLightingSceneComponent,a as RegisterClusteredLightingSceneComponent}from"./clusteredLightContainer.pure-CIdYMWSs.js";import{t as e}from"./clusteredLightingSceneComponent-CmD4Jj5G.js";e();

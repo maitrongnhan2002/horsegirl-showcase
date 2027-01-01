@@ -1,0 +1,1 @@
+import{n as e,t}from"./meshUVSpaceRenderer.vertex-vbA2ceNq.js";t();export{e as meshUVSpaceRendererVertexShaderWGSL};

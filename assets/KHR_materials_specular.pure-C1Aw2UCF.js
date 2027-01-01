@@ -1,0 +1,1 @@
+export{t as KHR_materials_specular}from"./KHR_materials_specular.pure-DCFinEs7.js";

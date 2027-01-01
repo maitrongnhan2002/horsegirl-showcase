@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DoHqwKmD.js";import{c as t,r as n}from"./math.vector.pure-wE22GOJy.js";var r=e((()=>{t(),n()}));export{r as t};

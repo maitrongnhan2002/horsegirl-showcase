@@ -1,0 +1,1 @@
+export{t as KHR_materials_diffuse_roughness}from"./KHR_materials_diffuse_roughness.pure-BwEtNUNu.js";

@@ -1,0 +1,1 @@
+export{t as KHR_materials_volume}from"./KHR_materials_volume.pure-D88Zp_16.js";

@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,t as n}from"./abstractAudioBus-Dwrdebh-.js";var r,i=e((()=>{t(),r=class extends n{constructor(e,t){super(e,t)}}}));export{i as n,r as t};

@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DoHqwKmD.js";import{l as t,n}from"./buffer.pure-D7r9kGDk.js";e((()=>{}));var r=e((()=>{t(),n()}));export{r as t};

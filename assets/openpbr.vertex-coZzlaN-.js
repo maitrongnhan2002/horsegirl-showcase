@@ -1,0 +1,1 @@
+import{n as e,t}from"./openpbr.vertex-CyU6tqro.js";t();export{e as openpbrVertexShader};

@@ -1,0 +1,1 @@
+import{n as e,t}from"./clipPlaneVertexDeclaration-BUgOtBFd.js";e();export{t as clipPlaneVertexDeclaration};

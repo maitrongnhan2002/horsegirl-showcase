@@ -1,0 +1,1 @@
+import{n as e,t}from"./fluentBackplate.vertex-CgUhzcSC.js";e();export{t as fluentBackplateVertexShader};

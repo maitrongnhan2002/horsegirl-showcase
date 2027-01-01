@@ -1,0 +1,1 @@
+import{n as e,t}from"./particles.fragment-CLzw47ld.js";t();export{e as particlesPixelShader};

@@ -1,0 +1,1 @@
+import{n as e,t}from"./fogFragmentDeclaration-CNat7Rvy.js";e();export{t as fogFragmentDeclarationWGSL};

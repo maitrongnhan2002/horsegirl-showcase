@@ -1,0 +1,1 @@
+export{t as KHR_mesh_quantization}from"./KHR_mesh_quantization.pure-BR-A3693.js";

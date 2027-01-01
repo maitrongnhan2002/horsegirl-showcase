@@ -1,0 +1,1 @@
+export{t as EXT_lights_image_based}from"./EXT_lights_image_based.pure-C9uhRQtb.js";

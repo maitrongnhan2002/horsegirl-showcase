@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DoHqwKmD.js";import{r as t,t as n}from"./abstractEngine.pure-3KVBf3bY.js";function r(){i||(i=!0,n.prototype.createDepthStencilTexture=function(e,t,n){if(t.isCube){let n=e.width||e;return this._createDepthStencilCubeTexture(n,t)}return this._createDepthStencilTexture(e,t,n)})}var i,a=e((()=>{t(),i=!1}));export{a as n,r as t};

@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DoHqwKmD.js";import{a as t,r as n}from"./math.color.pure-Cs_qmsZy.js";var r=e((()=>{t(),n()}));export{r as t};

@@ -1,0 +1,1 @@
+export{t as KHR_materials_unlit}from"./KHR_materials_unlit.pure-BXoxvXCo.js";

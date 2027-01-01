@@ -1,0 +1,1 @@
+import{n as e,t}from"./iblDominantDirection.fragment-CpzqfS8E.js";e();export{t as iblDominantDirectionPixelShaderWGSL};

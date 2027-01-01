@@ -1,0 +1,1 @@
+import{n as e,t}from"./volumetricLightScatteringPass.vertex-DzfuNQvl.js";t();export{e as volumetricLightScatteringPassVertexShader};

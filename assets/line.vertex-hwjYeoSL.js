@@ -1,0 +1,1 @@
+import{n as e,t}from"./line.vertex-NdXp378T.js";t();export{e as lineVertexShaderWGSL};

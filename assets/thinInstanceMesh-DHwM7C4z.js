@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,t as n}from"./thinInstanceMesh.pure-D8hknBLH.js";e((()=>{}));var r=e((()=>{t(),n()}));export{r as t};

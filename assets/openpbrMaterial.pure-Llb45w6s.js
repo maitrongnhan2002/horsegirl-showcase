@@ -1,0 +1,1 @@
+import{i as e,n as t,r as n,t as r}from"./openpbrMaterial.pure-kIt4NmEw.js";e();export{r as OpenPBRMaterial,t as OpenPBRMaterialDefines,n as RegisterOpenpbrMaterial};

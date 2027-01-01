@@ -1,0 +1,1 @@
+export{t as KHR_node_hoverability,r as _RegisterKHRNodeHoverabilityRuntime}from"./KHR_node_hoverability.pure-B6zRU0jh.js";

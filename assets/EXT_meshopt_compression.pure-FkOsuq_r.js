@@ -1,0 +1,1 @@
+export{t as EXT_meshopt_compression}from"./EXT_meshopt_compression.pure-0IJSA-OD.js";

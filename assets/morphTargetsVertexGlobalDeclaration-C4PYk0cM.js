@@ -1,0 +1,1 @@
+import{n as e,t}from"./morphTargetsVertexGlobalDeclaration-D31D2l1z.js";t();export{e as morphTargetsVertexGlobalDeclarationWGSL};

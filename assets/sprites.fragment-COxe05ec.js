@@ -1,0 +1,1 @@
+import{n as e,t}from"./sprites.fragment-Bh2Wca2S.js";t();export{e as spritesPixelShader};

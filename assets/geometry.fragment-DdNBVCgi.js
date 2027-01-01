@@ -1,0 +1,1 @@
+import{n as e,t}from"./geometry.fragment-birttR0g.js";e();export{t as geometryPixelShaderWGSL};

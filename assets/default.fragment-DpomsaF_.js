@@ -1,0 +1,1 @@
+import{n as e,t}from"./default.fragment-BDR0SuUt.js";e();export{t as defaultPixelShader};

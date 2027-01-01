@@ -1,0 +1,1 @@
+import{r as e,t}from"./glTFLoaderExtensionRegistry-DWHDBZqP.js";var n=`KHR_mesh_quantization`,r=class{constructor(e){this.name=n,this.enabled=e.isExtensionUsed(n)}dispose(){}},i=!1;function a(){i||(i=!0,e(n),t(n,!0,e=>new r(e)))}export{a as n,r as t};

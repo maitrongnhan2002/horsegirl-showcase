@@ -1,0 +1,1 @@
+import{n as e,t}from"./gaussianSplattingFragmentDeclaration-Bg_inmcf.js";e();export{t as gaussianSplattingFragmentDeclarationWGSL};

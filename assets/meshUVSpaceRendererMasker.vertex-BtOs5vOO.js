@@ -1,0 +1,1 @@
+import{n as e,t}from"./meshUVSpaceRendererMasker.vertex-K10VrFZm.js";t();export{e as meshUVSpaceRendererMaskerVertexShaderWGSL};

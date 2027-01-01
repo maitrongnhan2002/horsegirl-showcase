@@ -1,0 +1,1 @@
+export{t as KHR_materials_scatter}from"./KHR_materials_scatter.pure-CegrC6Fy.js";

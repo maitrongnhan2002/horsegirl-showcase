@@ -1,0 +1,1 @@
+import{n as e,t}from"./boundingBoxRenderer.vertex-BClEd7qn.js";e();export{t as boundingBoxRendererVertexShaderWGSL};

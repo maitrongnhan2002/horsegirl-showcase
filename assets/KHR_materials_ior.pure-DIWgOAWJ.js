@@ -1,0 +1,1 @@
+export{t as KHR_materials_ior}from"./KHR_materials_ior.pure-CMkcBmHZ.js";

@@ -1,0 +1,1 @@
+import{n as e,t}from"./openpbr.vertex-Dxu-F5SR.js";t();export{e as openpbrVertexShaderWGSL};

@@ -1,0 +1,1 @@
+import{n as e,t}from"./glTFSerializer-DrKQCOzx.js";e();export{t as GLTF2Export};

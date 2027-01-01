@@ -1,0 +1,1 @@
+export{t as KHR_interactivity,i as _RegisterKHRInteractivityRuntime}from"./KHR_interactivity.pure-C9WB8YWJ.js";

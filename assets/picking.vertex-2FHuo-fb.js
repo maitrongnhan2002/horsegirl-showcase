@@ -1,0 +1,1 @@
+import{n as e,t}from"./picking.vertex-DZTapN4G.js";t();export{e as pickingVertexShader};

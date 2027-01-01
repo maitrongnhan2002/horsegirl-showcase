@@ -1,0 +1,1 @@
+import{n as e,t}from"./rsmFullGlobalIllumination.fragment-B-kUbCPI.js";t();export{e as rsmFullGlobalIlluminationPixelShaderWGSL};

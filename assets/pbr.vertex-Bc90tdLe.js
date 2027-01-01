@@ -1,0 +1,1 @@
+import{n as e,t}from"./pbr.vertex-Cb4gjdDs.js";t();export{e as pbrVertexShader};

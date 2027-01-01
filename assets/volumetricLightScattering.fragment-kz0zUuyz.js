@@ -1,0 +1,1 @@
+import{n as e,t}from"./volumetricLightScattering.fragment-D8wRN6s4.js";t();export{e as volumetricLightScatteringPixelShader};

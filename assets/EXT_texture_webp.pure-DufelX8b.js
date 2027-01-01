@@ -1,0 +1,1 @@
+export{t as EXT_texture_webp}from"./EXT_texture_webp.pure-7zs0VEIk.js";

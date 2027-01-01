@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DoHqwKmD.js";import{r as t}from"./sphericalPolynomial.pure-DFC-6SBk.js";var n=e((()=>{t()}));export{n as t};

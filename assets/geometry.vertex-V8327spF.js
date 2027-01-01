@@ -1,0 +1,1 @@
+import{n as e,t}from"./geometry.vertex-Cp_n3Fk-.js";e();export{t as geometryVertexShaderWGSL};

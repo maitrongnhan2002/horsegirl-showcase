@@ -1,0 +1,1 @@
+import{n as e,t}from"./lightFragment-BSsf4uJp.js";t();export{e as lightFragmentWGSL};

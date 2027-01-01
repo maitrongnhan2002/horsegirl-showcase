@@ -1,0 +1,1 @@
+import{n as e,r as t,t as n}from"./instancedMesh.pure-D5_qkjf-.js";t();export{n as InstancedMesh,e as RegisterInstancedMesh};

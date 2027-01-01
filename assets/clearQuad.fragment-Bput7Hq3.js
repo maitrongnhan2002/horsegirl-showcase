@@ -1,0 +1,1 @@
+import{n as e,t}from"./clearQuad.fragment-C1fEAn_A.js";e();export{t as clearQuadPixelShaderWGSL};

@@ -1,0 +1,1 @@
+import{n as e,t}from"./gaussianSplattingFragmentDeclaration-B8gj5l5I.js";e();export{t as gaussianSplattingFragmentDeclaration};

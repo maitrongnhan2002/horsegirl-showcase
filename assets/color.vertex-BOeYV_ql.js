@@ -1,0 +1,1 @@
+import{n as e,t}from"./color.vertex-PiWcZ8h4.js";e();export{t as colorVertexShader};

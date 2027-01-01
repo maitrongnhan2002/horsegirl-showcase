@@ -1,0 +1,1 @@
+import{n as e,t}from"./bonesVertex-Da09VEZF.js";e();export{t as bonesVertexWGSL};

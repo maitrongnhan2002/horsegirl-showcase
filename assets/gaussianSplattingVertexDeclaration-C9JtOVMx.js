@@ -1,0 +1,1 @@
+import{n as e,t}from"./gaussianSplattingVertexDeclaration-Cpx6yWRK.js";e();export{t as gaussianSplattingVertexDeclarationWGSL};

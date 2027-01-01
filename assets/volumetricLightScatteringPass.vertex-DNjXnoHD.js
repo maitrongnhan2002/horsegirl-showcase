@@ -1,0 +1,1 @@
+import{n as e,t}from"./volumetricLightScatteringPass.vertex-CI_JeXPd.js";t();export{e as volumetricLightScatteringPassVertexShaderWGSL};

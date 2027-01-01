@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DoHqwKmD.js";function t(e){if(!e)return null;if(typeof e==`string`)return e;if(typeof e.play==`function`)return null;let t=e.name;return typeof t==`string`?t:null}function n(e,n){if(n&&typeof n.play==`function`)return n;let r=t(n);return r===null?null:e.configuration.coordinator.getSoundAsset(r)}var r=e((()=>{}));export{n,r,t};

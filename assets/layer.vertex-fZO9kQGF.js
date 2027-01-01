@@ -1,0 +1,1 @@
+import{n as e,t}from"./layer.vertex-DbW4r7w3.js";t();export{e as layerVertexShaderWGSL};

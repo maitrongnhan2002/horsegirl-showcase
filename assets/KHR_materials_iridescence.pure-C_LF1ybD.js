@@ -1,0 +1,1 @@
+export{t as KHR_materials_iridescence}from"./KHR_materials_iridescence.pure-C8D14iUX.js";

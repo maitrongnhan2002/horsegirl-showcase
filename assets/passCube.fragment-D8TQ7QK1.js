@@ -1,0 +1,1 @@
+import{n as e,t}from"./passCube.fragment-BRWZwmxF.js";t();export{e as passCubePixelShaderWGSL};

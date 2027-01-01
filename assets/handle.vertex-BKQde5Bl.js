@@ -1,0 +1,1 @@
+import{n as e,t}from"./handle.vertex-UGAAVpL3.js";e();export{t as handleVertexShader};

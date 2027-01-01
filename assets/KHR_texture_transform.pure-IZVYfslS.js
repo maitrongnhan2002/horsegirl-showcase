@@ -1,0 +1,1 @@
+export{t as KHR_texture_transform}from"./KHR_texture_transform.pure-qVk2WPHo.js";

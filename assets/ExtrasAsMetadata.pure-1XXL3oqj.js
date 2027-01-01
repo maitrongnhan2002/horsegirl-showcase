@@ -1,0 +1,1 @@
+export{t as ExtrasAsMetadata}from"./ExtrasAsMetadata.pure-Btx7eldQ.js";

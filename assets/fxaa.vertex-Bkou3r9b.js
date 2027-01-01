@@ -1,0 +1,1 @@
+import{n as e,t}from"./fxaa.vertex-DkBQ7kjM.js";e();export{t as fxaaVertexShaderWGSL};

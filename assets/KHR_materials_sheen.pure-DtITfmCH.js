@@ -1,0 +1,1 @@
+export{t as KHR_materials_sheen}from"./KHR_materials_sheen.pure-ARjYVgPu.js";

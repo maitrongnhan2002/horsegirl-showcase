@@ -1,0 +1,1 @@
+import{n as e,t}from"./volumetricLightScattering.fragment-CwG-cUwP.js";t();export{e as volumetricLightScatteringPixelShaderWGSL};

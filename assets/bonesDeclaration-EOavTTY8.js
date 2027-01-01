@@ -1,0 +1,1 @@
+import{n as e,t}from"./bonesDeclaration-CtsQ_hS6.js";e();export{t as bonesDeclaration};

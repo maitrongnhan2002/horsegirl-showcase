@@ -1,0 +1,1 @@
+export{t as KHR_animation_pointer,n as RegisterKHR_animation_pointer}from"./KHR_animation_pointer.pure-CSelK0C0.js";

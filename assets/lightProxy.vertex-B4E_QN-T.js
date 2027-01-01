@@ -1,0 +1,1 @@
+import{n as e,t}from"./lightProxy.vertex-AVmoXeaF.js";t();export{e as lightProxyVertexShader};

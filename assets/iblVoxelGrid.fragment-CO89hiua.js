@@ -1,0 +1,1 @@
+import{n as e,t}from"./iblVoxelGrid.fragment-YYWTlMFc.js";e();export{t as iblVoxelGridPixelShaderWGSL};

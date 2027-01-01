@@ -1,0 +1,1 @@
+export{t as EXT_lights_area}from"./EXT_lights_area.pure-BzCapmsf.js";

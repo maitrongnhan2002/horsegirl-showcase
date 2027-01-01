@@ -1,0 +1,1 @@
+export{t as KHR_materials_diffuse_transmission}from"./KHR_materials_diffuse_transmission.pure-DUlRNXbM.js";

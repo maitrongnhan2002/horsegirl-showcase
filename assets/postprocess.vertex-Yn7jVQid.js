@@ -1,0 +1,1 @@
+import{n as e,t}from"./postprocess.vertex-CXLOytF8.js";t();export{e as postprocessVertexShaderWGSL};

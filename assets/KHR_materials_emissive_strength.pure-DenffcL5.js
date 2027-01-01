@@ -1,0 +1,1 @@
+export{t as KHR_materials_emissive_strength}from"./KHR_materials_emissive_strength.pure-qmb94UU9.js";

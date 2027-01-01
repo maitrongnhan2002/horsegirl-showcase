@@ -1,0 +1,1 @@
+import{n as e,t}from"./outline.vertex-Dw1kr1f1.js";t();export{e as outlineVertexShaderWGSL};

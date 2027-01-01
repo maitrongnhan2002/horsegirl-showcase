@@ -1,0 +1,1 @@
+import{n as e,t}from"./lightProxy.vertex-CbL2eG9I.js";t();export{e as lightProxyVertexShaderWGSL};

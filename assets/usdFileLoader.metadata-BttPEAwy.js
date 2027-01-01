@@ -1,0 +1,1 @@
+var e={name:`usd`,extensions:{".usd":{isBinary:!0},".usda":{isBinary:!0},".usdc":{isBinary:!0},".usdz":{isBinary:!0}}};export{e as t};

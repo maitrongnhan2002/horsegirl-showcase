@@ -1,0 +1,1 @@
+import{n as e,t}from"./meshUVSpaceRenderer.fragment-D69yTUto.js";t();export{e as meshUVSpaceRendererPixelShaderWGSL};

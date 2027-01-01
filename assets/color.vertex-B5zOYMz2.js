@@ -1,0 +1,1 @@
+import{n as e,t}from"./color.vertex-B9BLDGDD.js";e();export{t as colorVertexShaderWGSL};

@@ -1,0 +1,1 @@
+import{n as e,t}from"./sprites.fragment-ITlRXD9i.js";t();export{e as spritesPixelShaderWGSL};

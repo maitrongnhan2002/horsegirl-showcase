@@ -1,0 +1,1 @@
+import{n as e,t}from"./mrdlBackplate.vertex-Dszg23li.js";t();export{e as mrdlBackplateVertexShader};

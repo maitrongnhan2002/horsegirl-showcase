@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DoHqwKmD.js";import{a as t,o as n,r,t as i}from"./clusteredLightContainer.pure-CIdYMWSs.js";var a=e((()=>{n(),r(),t(i)}));export{a as t};

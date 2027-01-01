@@ -1,0 +1,1 @@
+import{n as e,t}from"./morphTargetsVertexDeclaration-Bn9H2d3H.js";t();export{e as morphTargetsVertexDeclaration};

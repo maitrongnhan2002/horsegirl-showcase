@@ -1,0 +1,1 @@
+import{n as e,t}from"./blackAndWhite.fragment-CvakKM2a.js";e();export{t as blackAndWhitePixelShader};

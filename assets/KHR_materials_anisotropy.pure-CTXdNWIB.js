@@ -1,0 +1,1 @@
+export{t as KHR_materials_anisotropy}from"./KHR_materials_anisotropy.pure-BzCpqhd1.js";

@@ -1,0 +1,1 @@
+var e=`'Hg Icons', 'Segoe UI', Roboto, system-ui, sans-serif`,t=`'Hg Sans', ${e}`,n=`'Hg Narrow', ${e}`,r=()=>Promise.race([Promise.all([`400 16px ${t}`,`700 16px ${t}`,`700 16px ${n}`].map(e=>document.fonts.load(e,`Aaạ★🏆`))).catch(()=>void 0),new Promise(e=>window.setTimeout(e,2500))]);export{t as n,r,n as t};

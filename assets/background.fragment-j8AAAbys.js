@@ -1,0 +1,1 @@
+import{n as e,t}from"./background.fragment-D1mxbe2u.js";e();export{t as backgroundPixelShader};

@@ -1,0 +1,1 @@
+export{t as EXT_texture_avif}from"./EXT_texture_avif.pure-TDPBlD97.js";

@@ -1,0 +1,1 @@
+import{n as e,t}from"./background.fragment-Dyqqmchk.js";e();export{t as backgroundPixelShaderWGSL};

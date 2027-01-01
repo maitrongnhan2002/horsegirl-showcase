@@ -1,0 +1,1 @@
+import{n as e,t}from"./logDepthDeclaration-iYxuUQb1.js";t();export{e as logDepthDeclarationWGSL};

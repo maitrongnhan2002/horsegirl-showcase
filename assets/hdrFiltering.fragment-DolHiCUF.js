@@ -1,0 +1,6 @@
+import{n as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,t as n}from"./shaderStore--Pm9x_6V.js";import{n as r,t as i}from"./helperFunctions-D0T0Tjl_.js";import{i as a,n as o,r as s,t as c}from"./hdrFilteringFunctions-t71JwrKJ.js";import{n as l,t as u}from"./pbrBRDFFunctions-DfRzvUdl.js";var d,f,p,m,h=e((()=>{t(),r(),a(),u(),o(),d=`hdrFilteringPixelShader`,f=`#include<helperFunctions>
+#include<importanceSampling>
+#include<pbrBRDFFunctions>
+#include<hdrFilteringFunctions>
+uniform alphaG: f32;var inputTextureSampler: sampler;var inputTexture: texture_cube<f32>;uniform vFilteringInfo: vec2f;uniform hdrScale: f32;varying direction: vec3f;@fragment
+fn main(input: FragmentInputs)->FragmentOutputs {var color: vec3f=radiance(uniforms.alphaG,inputTexture,inputTextureSampler,input.direction,uniforms.vFilteringInfo);fragmentOutputs.color= vec4f(color*uniforms.hdrScale,1.0);}`,n.ShadersStoreWGSL[d]||(n.ShadersStoreWGSL[d]=f),p=[i,s,l,c];for(let e of p)n.IncludesShadersStoreWGSL[e.name]||(n.IncludesShadersStoreWGSL[e.name]=e.shader);m={name:d,shader:f}}));export{h as n,m as t};

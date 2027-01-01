@@ -1,0 +1,1 @@
+export{t as KHR_lights}from"./KHR_lights_punctual.pure-CE9GukE9.js";

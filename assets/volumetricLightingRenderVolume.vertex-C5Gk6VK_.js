@@ -1,0 +1,4 @@
+import{n as e}from"./rolldown-runtime-DoHqwKmD.js";import{n as t,t as n}from"./shaderStore--Pm9x_6V.js";import{n as r,t as i}from"./sceneVertexDeclaration-D3CysvwM.js";import{n as a,t as o}from"./sceneUboDeclaration-CJBFmYx_.js";import{n as s,t as c}from"./meshVertexDeclaration-Bsehj-mx.js";import{n as l,t as u}from"./meshUboDeclaration-Dp1sL4nG.js";var d,f,p,m;e((()=>{t(),i(),o(),c(),u(),d=`volumetricLightingRenderVolumeVertexShader`,f=`#include<__decl__sceneVertex>
+#include<__decl__meshVertex>
+attribute vec3 position;varying vec4 vWorldPos;void main(void) {vec4 worldPos=world*vec4(position,1.0);vWorldPos=worldPos;gl_Position=viewProjection*worldPos;}
+`,n.ShadersStore[d]||(n.ShadersStore[d]=f),p=[r,a,s,l];for(let e of p)n.IncludesShadersStore[e.name]||(n.IncludesShadersStore[e.name]=e.shader);m={name:d,shader:f}}))();export{m as volumetricLightingRenderVolumeVertexShader};

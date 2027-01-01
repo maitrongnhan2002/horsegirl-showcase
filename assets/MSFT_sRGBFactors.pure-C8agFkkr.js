@@ -1,0 +1,1 @@
+export{t as MSFT_sRGBFactors}from"./MSFT_sRGBFactors.pure-BCK9Zv3V.js";

@@ -1,0 +1,1 @@
+import{n as e,t}from"./particles.vertex-f8UdUyDM.js";t();export{e as particlesVertexShader};

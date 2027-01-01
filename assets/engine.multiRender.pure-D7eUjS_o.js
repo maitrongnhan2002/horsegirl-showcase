@@ -1,0 +1,1 @@
+import{n as e,t}from"./engine.multiRender.pure-BhflEB-p.js";e();export{t as RegisterEnginesWebGPUExtensionsEngineMultiRender};

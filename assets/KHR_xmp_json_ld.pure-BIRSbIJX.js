@@ -1,0 +1,1 @@
+export{t as KHR_xmp_json_ld}from"./KHR_xmp_json_ld.pure-C70plWuc.js";

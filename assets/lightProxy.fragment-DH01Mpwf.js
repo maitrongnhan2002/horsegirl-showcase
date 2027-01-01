@@ -1,0 +1,1 @@
+import{n as e,t}from"./lightProxy.fragment-VPaE4OGX.js";t();export{e as lightProxyPixelShaderWGSL};

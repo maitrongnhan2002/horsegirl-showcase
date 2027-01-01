@@ -1,0 +1,1 @@
+import{n as e,t}from"./sprites.vertex-EGWsFbOo.js";t();export{e as spritesVertexShader};

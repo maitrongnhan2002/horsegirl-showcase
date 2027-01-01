@@ -1,0 +1,1 @@
+export{t as KHR_gaussian_splatting}from"./KHR_gaussian_splatting.pure-B2aP7eYm.js";

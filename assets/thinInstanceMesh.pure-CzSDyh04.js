@@ -1,0 +1,1 @@
+import{n as e,t}from"./thinInstanceMesh.pure-D8hknBLH.js";e();export{t as RegisterThinInstanceMesh};

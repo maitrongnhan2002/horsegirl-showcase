@@ -1,0 +1,1 @@
+export{t as KHR_materials_volume_scatter}from"./KHR_materials_volume_scatter.pure-ChyhyUZp.js";

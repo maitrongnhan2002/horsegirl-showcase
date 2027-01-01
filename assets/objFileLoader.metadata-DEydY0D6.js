@@ -1,0 +1,1 @@
+var e={name:`obj`,extensions:{".obj":{isBinary:!0}}};export{e as t};

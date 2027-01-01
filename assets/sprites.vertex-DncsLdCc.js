@@ -1,0 +1,1 @@
+import{n as e,t}from"./sprites.vertex-Dw1-Gv2G.js";t();export{e as spritesVertexShaderWGSL};

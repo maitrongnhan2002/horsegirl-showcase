@@ -1,0 +1,1 @@
+import{n as e,t}from"./lightVxFragmentDeclaration-Cnih8nTs.js";t();export{e as lightVxFragmentDeclaration};

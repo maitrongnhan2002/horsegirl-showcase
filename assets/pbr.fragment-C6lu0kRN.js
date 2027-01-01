@@ -1,0 +1,1 @@
+import{n as e,t}from"./pbr.fragment-BJKMCQm-.js";t();export{e as pbrPixelShader};

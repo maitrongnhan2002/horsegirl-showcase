@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Horsegirl Showcase</title>
+    <link rel="icon" href="/horsegirl-showcase/favicon.svg" type="image/svg+xml" />
+    <!-- the icon on a phone's home screen, and the picture of a shared link (27 Dec 2026; drawn by tools/icon/make.py).
+         display "browser" on purpose: an iPhone gives an app of its own an empty store, so the collection would seem gone -->
+    <link rel="apple-touch-icon" href="/horsegirl-showcase/icons/icon-180.png" />
+    <link rel="manifest" href="/horsegirl-showcase/game.webmanifest" />
+    <meta name="theme-color" content="#101830" />
+    <meta name="description" content="Collect real racehorses from around the world as anime horse girls." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Horsegirl Showcase" />
+    <meta property="og:description" content="Collect real racehorses from around the world as anime horse girls." />
+    <meta property="og:url" content="https://maitrongnhan2002.github.io/horsegirl-showcase/" />
+    <meta property="og:image" content="https://maitrongnhan2002.github.io/horsegirl-showcase/icons/share.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <style>html,body{background:#101830;height:100%;margin:0;overflow:hidden}#renderCanvas{touch-action:none;outline:none;width:100%;height:100%;display:block}#boot{color:#f6f0e2;z-index:10;background:#101830;justify-content:center;align-items:center;font:16px/1.5 Hg Sans,Segoe UI,sans-serif;transition:opacity .4s;display:flex;position:fixed;inset:0}#boot:not(.error){background:linear-gradient(#1018309e,#1018309e),#1a2338 url(/horsegirl-showcase/assets/title/title.webp) 70% 40%/cover}#boot.hidden{opacity:0;pointer-events:none}#boot .box{text-align:center;max-width:560px;padding:32px}#boot h1{letter-spacing:.02em;margin:0 0 8px;font-size:24px;font-weight:700}#boot .status{color:#e4dfd2}#boot .spinner{border:3px solid #2c3656;border-top-color:#ffd166;border-radius:50%;width:40px;height:40px;margin:20px auto 0;animation:.9s linear infinite spin}#boot.error .spinner{display:none}#boot .detail{text-align:left;color:#d9d5cb;margin-top:16px;font-size:15px}#boot .detail li{margin:6px 0}#boot code{color:#f3e3bd}#boot button{font:inherit;color:#1a1408;cursor:pointer;background:linear-gradient(#ffe39a,#ffd166 60%,#d9a521);border:0;border-radius:8px;margin-top:20px;padding:10px 22px}@keyframes spin{to{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){#boot .spinner{animation-duration:3s}}</style>
+    <script type="module" crossorigin src="/horsegirl-showcase/assets/main-CLXFYb_9.js"></script>
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/modulepreload-polyfill-P2Xu9kJm.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/rolldown-runtime-DoHqwKmD.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/observable-BiCEwjxO.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/internalTexture-BmjTDCeS.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/engineStore-5yGIc82U.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/logger-CRJ4T8gV.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/shaderStore--Pm9x_6V.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/domManagement-BnB5VPDW.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/devTools-D3SmfRLl.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/tools.functions-BqO92BMu.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/timingTools-MeEUmyL9.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/performanceConfigurator-BxmmDT-I.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/precisionDate-Rpbga12b.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/abstractEngine.pure-3KVBf3bY.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/thinEngine.pure-BdCL1m3N.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/abstractEngine-raGq1M7J.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/abstractEngine.dom.pure-B_qHMvzu.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/perfCounter-PzIxuDZJ.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/abstractEngine.renderPass.pure-CTgp08La.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/engine.pure-CmziVvgt.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/engine.alphaToCoverage.pure-pCBSXa4I.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/engine.renderTargetTexture.pure-DDms2PyU.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/engine.dynamicBuffer.pure-Wpykx6KF.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/arrayTools-CQc4K6oK.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/math.scalar.functions-gVCKc-Z_.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/typeStore-1z4ihf8x.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/math.vector.pure-wE22GOJy.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/math.axis-DTi-Vo6Q.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/math.color.pure-Cs_qmsZy.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/math.plane-ClYty0Zp.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/math.frustum-EC1uaZBM.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/math.path-0ur2skfX.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/math.size-DZYRGVNV.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/math.viewport-Bzi3tVvy.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/sphericalPolynomial.pure-DFC-6SBk.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/decorators-a0FBQbbT.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/guid-1WsOP0Gc.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/decorators.serialization-fa3ef2Vu.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/baseTexture.pure-DTnYd3pj.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/preload-helper-8Hyl3bck.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/abstractEngine.texture.pure-BlBrLKHT.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/webRequest-CvsZDqat.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/stringTools-C0e2pVlz.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/bufferUtils-Bz3NL7PV.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/fileTools.pure-GbQLQuyp.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/textureLoaderManager-DOjCtDn_.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/engine-CgMgkU_9.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/i18n-A5ZqW2_I.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/boot-CxdAkE2Q.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/quality-BPX6_e_6.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/notice-6strOaCU.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/paths-OYn40qD0.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/newVersion-BesnAXY1.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/clock-BL1jLkLz.js">
+    <link rel="preload" as="style" crossorigin href="/horsegirl-showcase/assets/app-CDY2U9ZI.css">
+    <link rel="preload" as="style" crossorigin href="/horsegirl-showcase/assets/font-GnOic5d_.css">
+    <link rel="preload" as="fetch" crossorigin href="/horsegirl-showcase/assets/globe/world.json">
+    <link rel="preload" as="fetch" crossorigin href="/horsegirl-showcase/assets/globe/world2.bin">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/cloud-eZWOQ1hV.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/cloud-BWG6vFE_.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/store-CfKNq3nU.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/evolution-BOu9lSb-.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/data-C_bGNXdB.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/festivals-BQigikbE.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/riding-CneXYVgD.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/riding-CYb3uLPa.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/courses-BNgZM1D0.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/countryCodes-D8xp8JQH.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/types-C2k6A7gp.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/app-u-17BJro.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/scene-DBNdN1Ev.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/scene.pure-cHLbyBYi.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/tools.pure-r7xtFEgs.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/instantiationTools-SjYs8kUo.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/smartArray-CYoMEVcV.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/uniformBuffer-JJL_sKDE.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/pickingInfo-CligGzy_.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/buffer.pure-D7r9kGDk.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/renderingManager-yRs7OnlI.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/floatingOriginMatrixOverrides-CRmwaG1Z.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/sceneComponent-D8KPglFn.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/pointerEvents-vUd-skUm.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/keyboardEvents-pzLwcqR5.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/uniqueIdGenerator-Ceh7sCpW.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/lightConstants-W8aScFr6.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/arcRotateCamera-BU2N2k-o.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/node-Rv423WyE.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/mesh.pure-CkDR0sof.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/material.pure-DLGST4DI.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/materialHelper.functions-BSXhijrM.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/drawWrapper-FjVK9FpB.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/compatibilityOptions-CX2I5W3s.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/materialHelper.geometryrendering-C7K3dcTQ.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/easing-CYYO2239.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/animation.pure-lN2o5jHI.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/targetCamera.pure-B_2af_Pz.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/cameraInputsManager-DfVssRqZ.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/math.vector-CKKOVnYT.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/math.color-BCchbrLD.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/ray-P2ukFqaR.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/tween-Ccjhit6Q.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/cityLights-aDKPWdFW.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/commonLook-D7TyOlid.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/roster-B2xYos_v.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/canvas2d-Cek63aow.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/mesh-BPfIN_oW.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/standardMaterial.pure-DaFzjYxf.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/imageProcessing-BP7om0p5.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/materialDefines-CDBcMiuu.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/effectFallbacks-C7qEoGpG.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/material-DsT_jOLD.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/material.detailMapConfiguration-EkYkEHva.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/vertexPullingHelper.functions-CJjXAbzq.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/shaderImportLoader-gkk_et_k.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/prepass.defines-COl7EIrB.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/standardMaterial-C__ow0F9.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/constants-Da3IXr2x.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/shaderMaterial.pure-B22Ge9w8.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/texture.pure-Duh_dWjj.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/shaderMaterial-Bzhrn7sQ.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/sphereBuilder.pure-CzEFjIXl.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/planeBuilder-qdtJpWoL.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/planeBuilder.pure-SrRK0MQx.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/linesBuilder-BZ3DxGBY.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/linesMesh.pure-Bw-W7B9Z.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/instancedMesh.pure-D5_qkjf-.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/bakedTexture-CEJ8r63X.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/texture-B3dEbCSZ.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/silks-DcXqbxR0.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/font-Ddz7R0Lm.js">
+    <link rel="modulepreload" crossorigin href="/horsegirl-showcase/assets/_virtual_hg-horses-CWjkxckJ.js">
+    <script>try{if(localStorage.getItem('horsegirl-language')==='vi')["/horsegirl-showcase/assets/vi-pRYFdTqj.js","/horsegirl-showcase/assets/silksVi-QOHwjk_S.js"].forEach(function(f){var l=document.createElement('link');l.rel='modulepreload';l.crossOrigin='';l.href=f;document.head.append(l)})}catch(e){}</script>
+  </head>
+  <body>
+    <canvas id="renderCanvas" aria-label="Horse girl showcase"></canvas>
+    <div id="boot" role="status" aria-live="polite">
+      <div class="box">
+        <h1>Horsegirl Showcase</h1>
+        <div class="status">Loading the 3D scene…</div>
+        <div class="spinner"></div>
+      </div>
+    </div>
+    <noscript><p style="color: #fff; padding: 24px">The showcase needs JavaScript.</p></noscript>
+    <script>
+      // The page can be an old copy whose code files are gone (every publish renames them): load it afresh once, then say
+      // so. Without this the start-up screen turned for good (test of 25 Dec 2026).
+      (function () {
+        // the game's language (src/i18n.ts), for the few words shown before the game's own code is here
+        var vi = false;
+        try { vi = localStorage.getItem('horsegirl-language') === 'vi'; } catch (x) { /* English */ }
+        if (vi) {
+          document.documentElement.lang = 'vi';
+          document.querySelector('#boot .status').textContent = 'Đang tải khung cảnh 3D…';
+        }
+        var key = 'hg-start-reloaded', failed = false;
+        var say = function () {
+          if (window.__hgStarted || document.getElementById('boot').className) return;
+          var box = document.querySelector('#boot .box');
+          document.getElementById('boot').className = 'error';
+          box.querySelector('.status').textContent = vi ? 'Không tải được trò chơi. Hãy kiểm tra kết nối rồi thử lại. Bộ sưu tập của bạn vẫn an toàn.' : 'The game could not be loaded. Check the connection, then try again. Your collection is safe.';
+          var b = document.createElement('button');
+          b.type = 'button';
+          b.textContent = vi ? 'Thử lại' : 'Try again';
+          b.onclick = function () { location.reload(); };
+          box.append(b);
+        };
+        addEventListener('error', function (e) {
+          if (failed || window.__hgStarted || !e.target || e.target.tagName !== 'SCRIPT') return;
+          failed = true;
+          try {
+            if (!sessionStorage.getItem(key)) { sessionStorage.setItem(key, '1'); location.reload(); return; }
+          } catch (x) { /* no session storage: say it */ }
+          say();
+        }, true);
+        setTimeout(say, 90000);
+      })();
+    </script>
+  </body>
+</html>
